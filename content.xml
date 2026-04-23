@@ -1,0 +1,1313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260421210839PQQ5R4</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026042121083959R13P</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>FÚTBOL SALA POR LA IGUALDAD</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>La lucha por la igualdad a través del deporte</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>David Fojo Escalante</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El alumnado trabajará habilidades específicas del fútbol sala (pase, control, conducción, tiro y juego en equipo), junto con aspectos tácticos básicos. Paralelamente, analizó la situación de la mujer en el fútbol, identificando desigualdades, estereotipos y avances en este ámbito. Además, desarrolló la competencia digital mediante la búsqueda, selección y creación de información, culminando en la elaboración de un recurso educativo digital.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776798340542</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mo8zutpz-jl9r1a6a2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutpz-jl9r1a6a2</odePageId>
+      <odeBlockId>block-1776684294777-dt7qbalkm</odeBlockId>
+      <blockName>PORTADA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutpz-jl9r1a6a2</odePageId>
+          <odeBlockId>block-1776684294777-dt7qbalkm</odeBlockId>
+          <odeIdeviceId>idevice-1776684294767-akqhx317q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><strong>FÚTBOL SALA POR LA IGUALDAD.</strong></p>
+<p>Bienvenido/a a este proyecto donde aprenderemos fútbol sala mientras reflexionamos sobre la igualdad en el deporte. A través de diferentes actividades, desarrollarás tus habilidades deportivas y tu pensamiento crítico.</p>
+<figure class="exe-figure position-center" style="width: 1200px; text-align: center;"><img src="{{context_path}}/content/resources/imageen.jpg" width="1200" height="1200" alt="Imagen de fútbol sala mixto" />
+<figcaption class="figcaption"><span class="title"><em>Imagen generada con IA</em></span> <span class="license"><span class="sep">(</span><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es"><span class="custom-license" title="">CC.BY.04</span></a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776684294767-akqhx317q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><strong>FÚTBOL SALA POR LA IGUALDAD.</strong></p>\n<p>Bienvenido/a a este proyecto donde aprenderemos fútbol sala mientras reflexionamos sobre la igualdad en el deporte. A través de diferentes actividades, desarrollarás tus habilidades deportivas y tu pensamiento crítico.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 1200px; text-align: center;\"><img src=\"{{context_path}}/content/resources/imageen.jpg\" width=\"1200\" height=\"1200\" alt=\"Imagen de fútbol sala mixto\" />\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Imagen generada con IA</em></span> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.es\"><span class=\"custom-license\" title=\"\">CC.BY.04</span></a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutq6-1e7x7anlq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutq6-1e7x7anlq</odePageId>
+      <odeBlockId>block-1776688172622-f986g6rel</odeBlockId>
+      <blockName>Presentación y descripción del proyecto</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutq6-1e7x7anlq</odePageId>
+          <odeBlockId>block-1776688172622-f986g6rel</odeBlockId>
+          <odeIdeviceId>idevice-1776688172618-05yf9mjwg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Presentación y descripción del proyecto, <strong><em>"fútbol sala por la igualdad". </em></strong>En este proyecto trabajaremos dos aspectos fundamentales:</p>
+<ul>
+<li>El aprendizaje del fútbol sala (técnica y táctica).</li>
+<li>La reflexión sobre la igualdad entre hombres y mujeres en el deporte<br /></li>
+</ul>
+<p>El objetivo final será crear una campaña de sensibilización utilizando herramientas digitales.</p>
+<p><a href="presentacion-y-descripcion-del-proyecto.html" title="presentación y descripción del proyecto">https://docs.google.com/document/d/1BG6EfHbEHQ69OW-CdJaF-VwyFffkJOkfKmK46XHGfPg/edit?usp=sharing</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776688172618-05yf9mjwg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Presentación y descripción del proyecto, <strong><em>\"fútbol sala por la igualdad\". </em></strong>En este proyecto trabajaremos dos aspectos fundamentales:</p>\n<ul>\n<li>El aprendizaje del fútbol sala (técnica y táctica).</li>\n<li>La reflexión sobre la igualdad entre hombres y mujeres en el deporte<br /></li>\n</ul>\n<p>El objetivo final será crear una campaña de sensibilización utilizando herramientas digitales.</p>\n<p><a href=\"exe-node:page-mo8zutq6-1e7x7anlq\" title=\"presentación y descripción del proyecto\">https://docs.google.com/document/d/1BG6EfHbEHQ69OW-CdJaF-VwyFffkJOkfKmK46XHGfPg/edit?usp=sharing</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutq8-s1ksvtt87</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos personales y garantías de derechos digitales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutq8-s1ksvtt87</odePageId>
+      <odeBlockId>block-1776697833457-slx50itnv</odeBlockId>
+      <blockName>Protección de datos personales y garantías de derechos digitales</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutq8-s1ksvtt87</odePageId>
+          <odeBlockId>block-1776697833457-slx50itnv</odeBlockId>
+          <odeIdeviceId>idevice-1776697833454-05ldcmz0v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el desarrollo de este proyecto se garantizará el respeto a la privacidad y a la protección de los datos personales del alumnado, haciendo un uso responsable y seguro de las herramientas digitales. Se fomentará el conocimiento de los derechos digitales, así como la importancia de no compartir información personal sin consentimiento y de respetar la imagen y datos de los demás.</p>
+<p>Asimismo, se utilizarán preferentemente plataformas educativas oficiales del centro y recursos que cumplan con la normativa vigente en materia de protección de datos.</p>
+<p>👉 Para más información, consulta el siguiente enlace:</p>
+<p><a href="proteccion-de-datos-personales-y-garantias-de-dere.html" title="Infografía sobre protección de datos personales y garantías de derechos digitales">https://canva.link/t1xsta9asqk5wl5</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776697833454-05ldcmz0v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el desarrollo de este proyecto se garantizará el respeto a la privacidad y a la protección de los datos personales del alumnado, haciendo un uso responsable y seguro de las herramientas digitales. Se fomentará el conocimiento de los derechos digitales, así como la importancia de no compartir información personal sin consentimiento y de respetar la imagen y datos de los demás.</p>\n<p>Asimismo, se utilizarán preferentemente plataformas educativas oficiales del centro y recursos que cumplan con la normativa vigente en materia de protección de datos.</p>\n<p>👉 Para más información, consulta el siguiente enlace:</p>\n<p><a href=\"exe-node:page-mo8zutq8-s1ksvtt87\" title=\"Infografía sobre protección de datos personales y garantías de derechos digitales\">https://canva.link/t1xsta9asqk5wl5</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqa-m22f4we2x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqa-m22f4we2x</odePageId>
+      <odeBlockId>block-1776698281941-bpg0yn8c8</odeBlockId>
+      <blockName>Descripción del producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqa-m22f4we2x</odePageId>
+          <odeBlockId>block-1776698281941-bpg0yn8c8</odeBlockId>
+          <odeIdeviceId>idevice-1776698281935-wln6pbsv1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://educacionadistancia.juntadeandalucia.es/profesorado/mod/forum/discuss.php?d=1783616" title="Elaboración de un cartel en CANVA a favor de la igualdad en el deporte">Elaboración de un cartel en CANVA a favor de la igualdad en el deporte</a> </p>
+<p>El alumnado elaborará una campaña de sensibilización sobre la igualdad en el deporte utilizando Canva. El producto consistirá en la creación de un cartel, infografía o publicación digital en la que deberán transmitir un mensaje claro a favor de la igualdad entre hombres y mujeres en el ámbito deportivo, integrando información veraz, elementos visuales atractivos y ejemplos trabajados durante el proyecto. Este producto permitirá aplicar los contenidos aprendidos y desarrollar la competencia digital a través de la creación de un material propio con intención comunicativa.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776698281935-wln6pbsv1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://educacionadistancia.juntadeandalucia.es/profesorado/mod/forum/discuss.php?d=1783616\" title=\"Elaboración de un cartel en CANVA a favor de la igualdad en el deporte\">Elaboración de un cartel en CANVA a favor de la igualdad en el deporte</a> </p>\n<p>El alumnado elaborará una campaña de sensibilización sobre la igualdad en el deporte utilizando Canva. El producto consistirá en la creación de un cartel, infografía o publicación digital en la que deberán transmitir un mensaje claro a favor de la igualdad entre hombres y mujeres en el ámbito deportivo, integrando información veraz, elementos visuales atractivos y ejemplos trabajados durante el proyecto. Este producto permitirá aplicar los contenidos aprendidos y desarrollar la competencia digital a través de la creación de un material propio con intención comunicativa.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mo8zutqa-m22f4we2x</odePageId>
+      <odeBlockId>block-1776771986436-o3na8yhvt</odeBlockId>
+      <blockName>Contenido DUA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqa-m22f4we2x</odePageId>
+          <odeBlockId>block-1776771986436-o3na8yhvt</odeBlockId>
+          <odeIdeviceId>idevice-1776771986434-56qfcrcv3</odeIdeviceId>
+          <odeIdeviceTypeName>udl-content</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-udlContent exe-udlContent-engagement"><section class="exe-udlContent-block js-hidden"><header class="exe-udlContent-header"><h2 style="display:none;">DUA</h2></header><div class="exe-udlContent-content"><div class="exe-udlContent-content-main"><p>El contenido del proyecto se ha diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la participación de todo el alumnado.</p>
+<p>En cuanto a la <strong>implicación</strong>, se han propuesto actividades motivadoras y cercanas al alumnado, como el fútbol sala y el análisis de la igualdad en el deporte, fomentando el interés, la participación activa y la conexión con su realidad.</p>
+<p>En la <strong>comprensión</strong>, se han utilizado diferentes formas de representación de la información (vídeos, textos, debate, recursos digitales y visuales), facilitando que el alumnado pueda entender los contenidos desde distintos canales y ritmos de aprendizaje.</p>
+<p>Por último, en la <strong>acción y expresión</strong>, se han ofrecido diversas formas para que el alumnado demuestre lo aprendido, como la práctica deportiva, la reflexión oral, la investigación y la creación de un producto digital en Canva, permitiendo así diferentes maneras de comunicar el conocimiento adquirido.</p></div></div></section></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqc-v53uqx2lp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación de contenidos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqc-v53uqx2lp</odePageId>
+      <odeBlockId>block-1776770560788-yj8214w6h</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqc-v53uqx2lp</odePageId>
+          <odeBlockId>block-1776770560788-yj8214w6h</odeBlockId>
+          <odeIdeviceId>idevice-1776770560782-qhvnwopga</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Las herramientas de curación de contenidos son recursos digitales que permiten buscar, seleccionar, organizar y compartir información relevante de forma estructurada.</p>
+<p><strong>Para el alumnado</strong>, su uso facilita el desarrollo del pensamiento crítico, ya que deben analizar la fiabilidad de las fuentes, seleccionar información adecuada y organizarla de manera clara. Además, favorecen el aprendizaje autónomo y el trabajo colaborativo, al permitir construir espacios compartidos con contenidos (enlaces, vídeos, imágenes, etc.).</p>
+<p><strong>Para el docente</strong>, estas herramientas resultan útiles para filtrar y organizar recursos educativos, ofrecer materiales de calidad al alumnado y guiar el proceso de aprendizaje. También permiten diseñar itinerarios de contenido más accesibles y adaptados, facilitando la enseñanza y el seguimiento del trabajo del alumnado.</p>
+<p>En conjunto, contribuyen a un uso más consciente, organizado y educativo de la información digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776770560782-qhvnwopga","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Las herramientas de curación de contenidos son recursos digitales que permiten buscar, seleccionar, organizar y compartir información relevante de forma estructurada.</p>\n<p><strong>Para el alumnado</strong>, su uso facilita el desarrollo del pensamiento crítico, ya que deben analizar la fiabilidad de las fuentes, seleccionar información adecuada y organizarla de manera clara. Además, favorecen el aprendizaje autónomo y el trabajo colaborativo, al permitir construir espacios compartidos con contenidos (enlaces, vídeos, imágenes, etc.).</p>\n<p><strong>Para el docente</strong>, estas herramientas resultan útiles para filtrar y organizar recursos educativos, ofrecer materiales de calidad al alumnado y guiar el proceso de aprendizaje. También permiten diseñar itinerarios de contenido más accesibles y adaptados, facilitando la enseñanza y el seguimiento del trabajo del alumnado.</p>\n<p>En conjunto, contribuyen a un uso más consciente, organizado y educativo de la información digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqe-0rhktlwwj</odePageId>
+  <odeParentPageId>page-mo8zutqc-v53uqx2lp</odeParentPageId>
+  <pageName>Herramientas de curación de contenidos del docente</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos del docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos del docente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqe-0rhktlwwj</odePageId>
+      <odeBlockId>block-1776698935277-sftc2ypzs</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqe-0rhktlwwj</odePageId>
+          <odeBlockId>block-1776698935277-sftc2ypzs</odeBlockId>
+          <odeIdeviceId>idevice-1776698935270-f06as8g9j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Herramientas para el docente:</p>
+<p><a href="https://www.symbaloo.com/mix/mi-webmix-0vea" title="Herramientas del docente">https://www.symbaloo.com/mix/mi-webmix-0vea</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776698935270-f06as8g9j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Herramientas para el docente:</p>\n<p><a href=\"https://www.symbaloo.com/mix/mi-webmix-0vea\" title=\"Herramientas del docente\">https://www.symbaloo.com/mix/mi-webmix-0vea</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqf-p376xrehb</odePageId>
+  <odeParentPageId>page-mo8zutqc-v53uqx2lp</odeParentPageId>
+  <pageName>Herramientas de curación de contenidos del alumnado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenidos del alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqf-p376xrehb</odePageId>
+      <odeBlockId>block-1776698985246-t07dj97nq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqf-p376xrehb</odePageId>
+          <odeBlockId>block-1776698985246-t07dj97nq</odeBlockId>
+          <odeIdeviceId>idevice-1776698985244-xebdw1rlh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Padlet para el alumnado:</p>
+<p><a href="https://padlet.com/dfojesc280/herramientas-para-el-alumnado-q4tvkzazo201664y" title="Padlet para el alumnado">https://padlet.com/dfojesc280/herramientas-para-el-alumnado-q4tvkzazo201664y</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776698985244-xebdw1rlh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Padlet para el alumnado:</p>\n<p><a href=\"https://padlet.com/dfojesc280/herramientas-para-el-alumnado-q4tvkzazo201664y\" title=\"Padlet para el alumnado\">https://padlet.com/dfojesc280/herramientas-para-el-alumnado-q4tvkzazo201664y</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqh-yah4fo0lj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal sobre las actividades y tareas del proyecto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal sobre las actividades y tareas del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal sobre las actividades y tareas del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqh-yah4fo0lj</odePageId>
+      <odeBlockId>block-1776699324607-83ve9yf5c</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqh-yah4fo0lj</odePageId>
+          <odeBlockId>block-1776699324607-83ve9yf5c</odeBlockId>
+          <odeIdeviceId>idevice-1776699324603-4svo5d0tu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La línea temporal del proyecto muestra de forma ordenada y visual la secuencia de actividades y tareas que se van a desarrollar a lo largo de las sesiones. Permite al alumnado comprender el proceso de aprendizaje, anticipar las fases del trabajo y organizarse mejor, identificando desde la introducción y práctica del fútbol sala hasta la investigación, creación del producto final y su exposición.</p>
+<p style="text-align: center;"><br /></p>
+<p style="text-align: center;"><img src="{{context_path}}/content/resources/Línea del tiempo fútbol sala por la igualdad(1).png" title="Línea temporal sobre las tareas a realizar" width="1366" height="762" alt="Línea temporal sobre las tareas a realizar" /><br /></p>
+<p><br /></p>
+<p style="text-align: center;"><strong>Línea temporal de tareas</strong> por <strong>David Fojo</strong> bajo licencia <strong>CC BY-SA 4.0.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776699324603-4svo5d0tu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La línea temporal del proyecto muestra de forma ordenada y visual la secuencia de actividades y tareas que se van a desarrollar a lo largo de las sesiones. Permite al alumnado comprender el proceso de aprendizaje, anticipar las fases del trabajo y organizarse mejor, identificando desde la introducción y práctica del fútbol sala hasta la investigación, creación del producto final y su exposición.</p>\n<p style=\"text-align: center;\"><br /></p>\n<p style=\"text-align: center;\"><img src=\"{{context_path}}/content/resources/Línea del tiempo fútbol sala por la igualdad(1).png\" title=\"Línea temporal sobre las tareas a realizar\" width=\"1366\" height=\"762\" alt=\"Línea temporal sobre las tareas a realizar\" /><br /></p>\n<p><br /></p>\n<p style=\"text-align: center;\"><strong>Línea temporal de tareas</strong> por <strong>David Fojo</strong> bajo licencia <strong>CC BY-SA 4.0.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqi-ev8xtxooq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación asociados a esas actividades</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación asociados a esas actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación asociados a esas actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqi-ev8xtxooq</odePageId>
+      <odeBlockId>block-1776700081474-emteyjmf5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqi-ev8xtxooq</odePageId>
+          <odeBlockId>block-1776700081474-emteyjmf5</odeBlockId>
+          <odeIdeviceId>idevice-1776700081470-8p5xja6gd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Los criterios de evaluación asociados a estas actividades se centran en valorar el desarrollo de habilidades motrices en fútbol sala, la participación activa y el trabajo en equipo, así como la capacidad del alumnado para analizar críticamente la desigualdad de género en el deporte. Además, se tiene en cuenta la creación de un producto digital adecuado, la claridad en la comunicación de ideas y la actitud de respeto y cooperación durante todo el proceso de aprendizaje.</p>
+<p><strong>Criterios de evaluación asociados a esas actividades:</strong></p>
+<p><a href="https://docs.google.com/document/d/19XhUvJ-OjnWRgJXeGQhmk9nh9S8LWZRGI2LBxioafts/edit?pli=1&tab=t.0#heading=h.v3kpl8zcktok" title="Criterios de evaluación asociados a esas actividades">https://docs.google.com/document/d/19XhUvJ-OjnWRgJXeGQhmk9nh9S8LWZRGI2LBxioafts/edit?pli=1&tab=t.0#heading=h.v3kpl8zcktok</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776700081470-8p5xja6gd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Los criterios de evaluación asociados a estas actividades se centran en valorar el desarrollo de habilidades motrices en fútbol sala, la participación activa y el trabajo en equipo, así como la capacidad del alumnado para analizar críticamente la desigualdad de género en el deporte. Además, se tiene en cuenta la creación de un producto digital adecuado, la claridad en la comunicación de ideas y la actitud de respeto y cooperación durante todo el proceso de aprendizaje.</p>\n<p><strong>Criterios de evaluación asociados a esas actividades:</strong></p>\n<p><a href=\"https://docs.google.com/document/d/19XhUvJ-OjnWRgJXeGQhmk9nh9S8LWZRGI2LBxioafts/edit?pli=1&tab=t.0#heading=h.v3kpl8zcktok\" title=\"Criterios de evaluación asociados a esas actividades\">https://docs.google.com/document/d/19XhUvJ-OjnWRgJXeGQhmk9nh9S8LWZRGI2LBxioafts/edit?pli=1&tab=t.0#heading=h.v3kpl8zcktok</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqj-j7ia0edn9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqj-j7ia0edn9</odePageId>
+      <odeBlockId>block-1776700223952-kbwz7sddt</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>english</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqj-j7ia0edn9</odePageId>
+          <odeBlockId>block-1776700223952-kbwz7sddt</odeBlockId>
+          <odeIdeviceId>idevice-1776700223950-v1w9k6g1s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Instrumentos de evaluación:</strong></p>
+<p><a href="https://docs.google.com/document/d/1t1FtPmPoozQPiNCeN3B9TNSDqiUTjNf1ntUau_8ry-0/edit?tab=t.0" title="Instrumentos de evaluación">INSTRUMENTOS DE EVALUACIÓN</a></p>
+<p> <br />Los instrumentos de evaluación utilizados permiten recoger información de forma variada y continua a lo largo del proyecto. Se ha empleado una lista de cotejo para observar el desempeño en las sesiones prácticas, un porfolio para recoger evidencias del aprendizaje y la reflexión del alumnado, y una rúbrica para valorar el producto final y su exposición. De este modo, se obtiene una visión global que integra aspectos motrices, cognitivos y actitudinales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776700223950-v1w9k6g1s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Instrumentos de evaluación:</strong></p>\n<p><a href=\"https://docs.google.com/document/d/1t1FtPmPoozQPiNCeN3B9TNSDqiUTjNf1ntUau_8ry-0/edit?tab=t.0\" title=\"Instrumentos de evaluación\">INSTRUMENTOS DE EVALUACIÓN</a></p>\n<p> <br />Los instrumentos de evaluación utilizados permiten recoger información de forma variada y continua a lo largo del proyecto. Se ha empleado una lista de cotejo para observar el desempeño en las sesiones prácticas, un porfolio para recoger evidencias del aprendizaje y la reflexión del alumnado, y una rúbrica para valorar el producto final y su exposición. De este modo, se obtiene una visión global que integra aspectos motrices, cognitivos y actitudinales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqk-7jm16zgwu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqk-7jm16zgwu</odePageId>
+      <odeBlockId>block-1776701063395-74522fdgg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqk-7jm16zgwu</odePageId>
+          <odeBlockId>block-1776701063395-74522fdgg</odeBlockId>
+          <odeIdeviceId>idevice-1776701063393-txv9ksz8e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/19XhUvJ-OjnWRgJXeGQhmk9nh9S8LWZRGI2LBxioafts/edit?usp=sharing" title="Guía didáctica">Guía didáctica</a></p>
+<p> <br />La guía didáctica recoge de forma organizada los elementos clave del proyecto, estableciendo la relación entre las tareas y los criterios de evaluación, así como la temporalización, la metodología y la atención a la diversidad. Su finalidad es servir de referencia tanto para el docente como para el alumnado, facilitando la comprensión del proceso de enseñanza-aprendizaje y asegurando la coherencia entre los objetivos, las actividades y la evaluación.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776701063393-txv9ksz8e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/19XhUvJ-OjnWRgJXeGQhmk9nh9S8LWZRGI2LBxioafts/edit?usp=sharing\" title=\"Guía didáctica\">Guía didáctica</a></p>\n<p> <br />La guía didáctica recoge de forma organizada los elementos clave del proyecto, estableciendo la relación entre las tareas y los criterios de evaluación, así como la temporalización, la metodología y la atención a la diversidad. Su finalidad es servir de referencia tanto para el docente como para el alumnado, facilitando la comprensión del proceso de enseñanza-aprendizaje y asegurando la coherencia entre los objetivos, las actividades y la evaluación.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mo8zutqm-vpmhpm4al</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mo8zutqm-vpmhpm4al</odePageId>
+      <odeBlockId>block-1776701718753-xci4cexiz</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mo8zutqm-vpmhpm4al</odePageId>
+          <odeBlockId>block-1776701718753-xci4cexiz</odeBlockId>
+          <odeIdeviceId>idevice-1776701718748-21o6u3kib</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autor:</strong> David Fojo Escalante<br /><strong>Descripción:</strong> Recurso educativo sobre fútbol sala e igualdad<br /><strong>Licencia:</strong> Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p><strong title="" download="exe-package:elp-name">Descarga: <a href="{{context_path}}/content/resources/futbol-sala-por-la-igualdad.elpx" title="futbol-sala-por-la-igualdad.elpx">botón de descarga</a></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776701718748-21o6u3kib","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autor:</strong> David Fojo Escalante<br /><strong>Descripción:</strong> Recurso educativo sobre fútbol sala e igualdad<br /><strong>Licencia:</strong> Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p><strong title=\"\" download=\"exe-package:elp-name\">Descarga: <a href=\"{{context_path}}/content/resources/futbol-sala-por-la-igualdad.elpx\" title=\"futbol-sala-por-la-igualdad.elpx\">botón de descarga</a></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
